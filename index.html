@@ -1,0 +1,64 @@
+<!DOCTYPE html>
+<html lang="tr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Open Meteo Hava Durumu - Onur Ekren</title>
+    <link rel="stylesheet" href="style.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css">
+</head>
+<body>
+
+    <header>
+        <div class="header-content">
+            <h1><i class="fas fa-cloud-sun-rain"></i> Hava Durumu Paneli</h1>
+            <p>Open Meteo API ile Anlık Hava Durumu Sorgulama</p>
+            <button id="themeBtn" onclick="temaDegistir()">🌙 Koyu Mod</button>
+        </div>
+    </header>
+
+    <section class="search-container">
+        <input type="text" id="searchInput" placeholder="Şehir adı girin (örn: Istanbul)...">
+        <button onclick="aramaYap()">Ara / Listele</button>
+        
+        <select id="sortSelect" onchange="sirala()">
+            <option value="default">Sıralama Seçiniz</option>
+            <option value="az">Şehir İsmi (A-Z)</option>
+            <option value="za">Şehir İsmi (Z-A)</option>
+        </select>
+    </section>
+
+    <div id="statusMessage" class="status-msg"></div>
+
+    <main id="mainContent">
+        <h3 id="listTitle" style="text-align:center; margin-bottom:10px; display:none;">Arama Sonuçları</h3>
+        <div id="cityList" class="card-container">
+            </div>
+    </main>
+
+    <section id="detailSection" class="hidden">
+        <button onclick="detayKapat()" class="back-btn">← Listeye Dön</button>
+        <div id="weatherDetail" class="detail-box">
+            </div>
+    </section>
+
+    <section class="info-section">
+        <div class="about">
+            <h3>Hakkımızda</h3>
+            <p>Bu proje, Open Meteo API kullanılarak geliştirilmiş bir hava durumu uygulamasıdır. Şehir ismine göre koordinat bulunur ve anlık hava durumu verisi çekilir.</p>
+        </div>
+        <div class="contact">
+            <h3>İletişim</h3>
+            <p>Geliştirici: <strong>Onur Ekren</strong></p>
+            <p>Öğrenci No: 2505903032</p>
+            <p>Bölüm: Ön Yüz Yazılım Geliştirme</p>
+        </div>
+    </section>
+
+    <footer>
+        <p>&copy; 2026 - Tüm Hakları Saklıdır | Onur Ekren</p>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>

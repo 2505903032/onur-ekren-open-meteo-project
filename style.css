@@ -1,0 +1,210 @@
+/* Genel Sıfırlama */
+* {
+    box-sizing: border-box;
+    margin: 0;
+    padding: 0;
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+}
+
+body {
+    background-color: #eef2f3;
+    color: #333;
+    transition: background 0.3s, color 0.3s;
+}
+
+/* Header */
+header {
+    background: linear-gradient(135deg, #3a7bd5, #00d2ff);
+    color: white;
+    padding: 25px;
+    text-align: center;
+    box-shadow: 0 2px 10px rgba(0,0,0,0.2);
+}
+
+#themeBtn {
+    background: rgba(0,0,0,0.6);
+    color: white;
+    border: none;
+    padding: 8px 15px;
+    border-radius: 20px;
+    cursor: pointer;
+    margin-top: 15px;
+    font-size: 0.9rem;
+}
+
+/* Arama Alanı */
+.search-container {
+    padding: 20px;
+    text-align: center;
+    background: #fff;
+    margin: 20px auto;
+    max-width: 800px;
+    border-radius: 10px;
+    box-shadow: 0 2px 5px rgba(0,0,0,0.05);
+}
+
+input, select, button {
+    padding: 12px;
+    margin: 5px;
+    border-radius: 5px;
+    border: 1px solid #ddd;
+    font-size: 1rem;
+}
+
+button {
+    background-color: #3a7bd5;
+    color: white;
+    border: none;
+    cursor: pointer;
+    font-weight: bold;
+}
+
+button:hover {
+    background-color: #265a9e;
+}
+
+/* Kart Listesi */
+.card-container {
+    display: grid;
+    grid-template-columns: repeat(auto-fill, minmax(250px, 1fr));
+    gap: 20px;
+    padding: 20px;
+    max-width: 1200px;
+    margin: 0 auto;
+}
+
+/* Kart Tasarımı */
+.card {
+    background: white;
+    border-radius: 12px;
+    padding: 20px;
+    box-shadow: 0 4px 6px rgba(0,0,0,0.1);
+    transition: transform 0.2s;
+    text-align: center;
+    border-top: 5px solid #00d2ff;
+}
+
+.card:hover {
+    transform: translateY(-5px);
+}
+
+.card h3 {
+    color: #2c3e50;
+    margin-bottom: 10px;
+}
+
+.card p {
+    color: #666;
+    margin-bottom: 15px;
+    font-size: 0.9rem;
+}
+
+.detail-btn {
+    width: 100%;
+    background: #2c3e50;
+    color: white;
+    padding: 10px;
+    border-radius: 5px;
+    border: none;
+    cursor: pointer;
+}
+
+/* Durum Mesajı */
+.status-msg {
+    text-align: center;
+    font-size: 1.2rem;
+    margin: 10px;
+    color: #e74c3c;
+    font-weight: bold;
+    min-height: 20px;
+}
+
+/* Detay Bölümü */
+.hidden {
+    display: none;
+}
+
+#detailSection {
+    max-width: 600px;
+    margin: 20px auto;
+    padding: 25px;
+    background: white;
+    border-radius: 15px;
+    box-shadow: 0 5px 20px rgba(0,0,0,0.2);
+    text-align: center;
+}
+
+.weather-big-icon {
+    font-size: 4rem;
+    color: #f39c12;
+    margin: 15px 0;
+}
+
+.weather-temp {
+    font-size: 3rem;
+    font-weight: bold;
+    color: #333;
+}
+
+.weather-info-grid {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 15px;
+    margin-top: 20px;
+    text-align: left;
+    background: #f8f9fa;
+    padding: 15px;
+    border-radius: 10px;
+}
+
+.back-btn {
+    background: #7f8c8d;
+    margin-bottom: 15px;
+}
+
+/* Hakkımda & İletişim */
+.info-section {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+    gap: 30px;
+    padding: 40px 20px;
+    background: #2c3e50;
+    color: #ecf0f1;
+    margin-top: 50px;
+}
+
+.info-section div {
+    max-width: 400px;
+}
+
+footer {
+    text-align: center;
+    padding: 15px;
+    background: #1a252f;
+    color: #95a5a6;
+    font-size: 0.8rem;
+}
+
+/* BONUS: Dark Mode */
+body.dark-mode {
+    background-color: #222;
+    color: #eee;
+}
+
+body.dark-mode .card,
+body.dark-mode .search-container,
+body.dark-mode #detailSection {
+    background-color: #333;
+    color: #eee;
+    border-color: #444;
+}
+
+body.dark-mode .card h3,
+body.dark-mode .weather-temp {
+    color: #00d2ff;
+}
+
+body.dark-mode .weather-info-grid {
+    background-color: #444;
+}
