@@ -4,7 +4,7 @@
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>Open Meteo Hava Durumu - Onur Ekren</title>
-    <link rel="stylesheet" href="style.css">
+    <link rel="stylesheet" href="css/style.css">
     <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css">
 </head>
 <body>
@@ -19,8 +19,8 @@
 
     <section class="search-container">
         <input type="text" id="searchInput" placeholder="Şehir adı girin (örn: Istanbul)...">
-        <button onclick="aramaYap()">Ara / Listele</button>
-        
+        <button id="searchBtn" onclick="aramaYap()">Ara / Listele</button>
+
         <select id="sortSelect" onchange="sirala()">
             <option value="default">Sıralama Seçiniz</option>
             <option value="az">Şehir İsmi (A-Z)</option>
@@ -59,6 +59,6 @@
         <p>&copy; 2026 - Tüm Hakları Saklıdır | Onur Ekren</p>
     </footer>
 
-    <script src="script.js"></script>
+    <script type="module" src="js/main.js"></script>
 </body>
 </html>
